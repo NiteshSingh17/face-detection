@@ -1,0 +1,51 @@
+# MediaMTX Configuration
+logLevel: info
+logDestinations: [stdout]
+
+# API
+api: yes
+apiAddress: 0.0.0.0:9997
+
+# Metrics
+metrics: yes
+metricsAddress: 0.0.0.0:9998
+
+# WebRTC configuration
+webRTC: yes
+webRTCAddress: :8889
+webRTCServerKey: server.key
+webRTCServerCert: server.crt
+webRTCAllowOrigin: "*"
+
+# HLS configuration  
+hls: yes
+hlsAddress: :8888
+hlsDirectory: ./hls
+hlsAllowOrigin: "*"
+
+# RTSP configuration
+rtsp: yes
+rtspAddress: :8554
+
+# Path defaults
+pathDefaults:
+  source: publisher
+  sourceTimeout: 10s
+  sourceOnDemand: no
+  runOnDemand: ""
+  runOnPublish: ""
+  runOnRead: ""
+
+# Paths for camera streams
+paths:
+  # Accept any camera stream
+  ~^camera_(.*)$:
+    source: publisher
+  
+  # Test stream
+  test:
+    source: publisher
+    
+  # Demo stream  
+  demo:
+    source: "rtsp://wowzaec2demo.streamlock.net/vod/mp4:BigBuckBunny_115k.mp4"
