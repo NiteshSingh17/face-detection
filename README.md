@@ -1,4 +1,8 @@
 
+
+https://github.com/user-attachments/assets/6d6b019d-9d49-426c-ba4e-68631471e2d5
+
+
 # Face Detection Dashboard (Webcam + RTSP)
 
 Full-stack, multi-service app with a React dashboard, Node.js API, Go worker, and MediaMTX for live RTSP relays with FFmpeg. Supports webcam face detection via TensorFlow.js and IP camera playback via HLS or WebRTC.
